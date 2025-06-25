@@ -1,4 +1,4 @@
-# CatOpt
+# CatOpt(Seq2pHopt-2.0)
 A deep learning-based predictor of enzyme optimal pH <br>
 Protein sequence -> enzyme optimal pH <br>
 Accuracy: RMSE=0.833, R2=0.479. <br>
