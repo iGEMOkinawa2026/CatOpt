@@ -1,0 +1,12 @@
+# SnakemakeとPythonの自動生成ファイル
+.snakemake/
+__pycache__/
+*.pyc
+
+# AIのモデル（大容量ファイル）
+*.pth
+models/
+
+# 計算結果とログ（コードを回せば再生成できるため除外）
+results/
+logs/
